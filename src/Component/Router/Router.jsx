@@ -4,6 +4,8 @@ import Home from '../Home/Home';
 import Homepage from '../Pages/HomePage';
 import AboutUs from '../Pages/AboutUs';
 import Profile from '../Pages/Profile';
+import Signup from '../Pages/SignUp';
+import SignIn from '../Pages/SignIn';
 
 const Router =createBrowserRouter([
     {
@@ -21,8 +23,16 @@ const Router =createBrowserRouter([
             {
                 path:"/profile",
                 element:<Profile></Profile>
+            },
+            {
+                path:"/signup",
+                element:<Signup></Signup>
+            },
+           {
+            path:"/signin",
+            element:<SignIn></SignIn>
             }
-        ]
+         ]
     }
 ]);
    
